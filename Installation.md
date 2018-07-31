@@ -6,4 +6,4 @@ Several quick start options are available:
 - Clone the repo: `git clone https://github.com/adshares/php-ads-client.git`
 - Install with [Composer](https://getcomposer.org/): `composer require adshares/php-ads-client`
 
-See [Usage »](https://github.com/adshares/php-ads-client/wiki/Usage)
+See [Usage](https://github.com/adshares/php-ads-client/wiki/Usage)
