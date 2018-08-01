@@ -44,17 +44,15 @@ Call commands using created client. In current version client supports all block
 
 # Tests
 
+Tests are split into three categories: end-to-end, unit and coding style.
+
 ## End-to-end tests
 
-TODO: how to run the automated tests
+Aim of end to end test is to check integration between PHP ADS Client and ADS blockchain network. Therefore working network must be set and ADS client must be installed in system. Tests are placed in `tests/E2E` directory and can be run with PHPUnit.
 
 ## Unit tests
 
-TODO: Explain what these tests test and why
-
-```
-Give an example
-```
+Unit tests are placed in `tests/Unit` directory and can be run with PHPUnit.
 
 ## Coding style tests
 
