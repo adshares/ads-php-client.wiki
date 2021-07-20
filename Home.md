@@ -59,11 +59,11 @@ Unit tests are placed in `tests/Unit` directory and can be run with PHPUnit.
 _PHP Code Sniffer_ is used to check compatiblity with PHP language and PSR-2 standard.
 ```
 ./vendor/bin/phpcs -s --standard=PHPCompatibility src tests
-./vendor/bin/phpcs -s --standard=PSR21 src tests
+./vendor/bin/phpcs -s --standard=PSR12 src tests
 ```
 _PHP Code Beautifier and Fixer_ can be used for automatic fix of PSR-2 incompatibility.
 ```
-./vendor/bin/phpcbf -s --standard=PSR21 src tests
+./vendor/bin/phpcbf -s --standard=PSR12 src tests
 ```
 _PHPStan_ is used for static analysis.
 ```
